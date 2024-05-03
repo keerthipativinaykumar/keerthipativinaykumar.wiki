@@ -6,7 +6,7 @@ Use this template to organize important information for your team. Add owners, v
 
 ---
 
-[About Me Getting Started](Vinay%20Kumar%20Keerthipati%20Wiki%207e54974f25dd4e5d8851018b0f83c4d3/Getting%20Started%2087d261b7efc14b8891dbd816500d3593.md)
+[About Me Getting Started](https://github.com/keerthipativinaykumar/keerthipativinaykumar/wiki/vinay-kumar-keerthipati-%E2%80%90-About-Me)
 
 [Products I have Worked On ](https://github.com/keerthipativinaykumar/keerthipativinaykumar/wiki/Projects-Lists)
 
