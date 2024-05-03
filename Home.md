@@ -1,6 +1,6 @@
-# Vinay Kumar Keerthipati Wiki
 
-Use this template to organize important information for your team. Add owners, verification, and tags to pages to keep them up to date. 
+![VK](https://media.licdn.com/dms/image/C5603AQGCpTUIr5LEQQ/profile-displayphoto-shrink_200_200/0/1604635344861?e=2147483647&v=beta&t=Uon8-3mQNLc4sKm6R06AHc4Da5G25EFGvaK5qIsnIP8)
+# Vinay Kumar Keerthipati Wiki's
 
 ## React-Native
 
