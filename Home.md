@@ -2,8 +2,6 @@
 ![VK](https://media.licdn.com/dms/image/C5603AQGCpTUIr5LEQQ/profile-displayphoto-shrink_200_200/0/1604635344861?e=2147483647&v=beta&t=Uon8-3mQNLc4sKm6R06AHc4Da5G25EFGvaK5qIsnIP8)
 # Vinay Kumar Keerthipati Wiki's
 
-------------
-
 > "Vinay Kumar Keerthipati - Profile", [Link](https://vinaykumarkeerthipati.online/)。
 
 | LinkedIn | Github | Gmail | Twitter |
@@ -12,45 +10,82 @@
 
 ----------------
 
-***About Me Getting Started
-I was working as a Mobile Application Developer Since Four Years, My total Experience Five Years.
+```About Me```
+> I was working as a Mobile Application Developer Since Four Years, My total Experience Five Years.
 
-***Products I have Worked On
-***
-vinay kumar keerthipati personal portfolio application 
- - Login
- - Helps in chat/Connect with me directly
- - Profile Management
- - Technical/Doubts/Services Offerings once Login
-***
-News Application
- - Eenadu Application
-***
-Hrms Application
- - Captures/Takes Employee Punches In & Out
-***
-Election Application
- - Application used for Field Reporters
-***
-Ticket Verification & Voucher Distribution Application
- - Employee Centric Application to verify customer ticket & giving away vouchers to customers for food
-***
-Ticket Booking Application
- - Customer Centric Application
-***
-Server App
- - Finding Server Status 
- - Finding latency
- - Finding Load Balancing performas
-***
-Doctors Application
- - Login
- - Manage Work Timings
- - Manage Appointments
- - Track Patient Records
- - Audio Consultation
- - Video Consultation
- - Profile Management
+----------------
+
+```Project 1```
+| Application Name | Features |
+| --------- | ----------  |
+| Vinay Kumar Keerthipati Personal Application |  - Login
+|  | - Helps in chat/Connect with me directly |
+|  | - Profile Management |
+|  | - Technical/Doubts/Services Offerings once Login |
+
+----------------
+
+```Project 2```
+| Application Name | Features |
+| --------- | ----------  |
+| News Application - Eenadu Application |  - Consent Acceptance |
+|  | - Preferences Selection |
+|  | - Bookmarks Management |
+|  | - Notifications History |
+|  | - Push Notifications |
+
+----------------
+
+```Project 3```
+| Application Name | Features |
+| --------- | ----------  |
+| Hrms Application | - Captures/Takes Employee Punches In & Out |
+
+----------------
+
+```Project 4```
+| Application Name | Features |
+| --------- | ----------  |
+| Election Application | - Application used for Field Reporters |
+
+----------------
+
+```Project 5```
+| Application Name | Features |
+| --------- | ----------  |
+| Ticket Verification & Voucher Distribution Application | - Employee Centric Application to verify customer ticket & giving away vouchers to customers for food |
+
+----------------
+
+```Project 5```
+| Application Name | Features |
+| --------- | ----------  |
+| Ticket Booking Application | - Customer Centric Application |
+
+----------------
+
+```Project 5```
+| Application Name | Features |
+| --------- | ----------  |
+| Server App | - Finding Server Status |
+|  | - Finding latency |
+|  | - Finding Load Balancing performas |
+
+----------------
+
+```Project 6```
+| Application Name | Features |
+| --------- | ----------  |
+| Doctors Application | - Login |
+|  | - Manage Work Timings |
+|  | - Manage Appointments |
+|  | - Track Patient Records |
+|  | - Audio Consultation |
+|  | - Video Consultation |
+|  | - Profile Management |
+
+----------------
+
 ***
 Patients Application
  - Login
