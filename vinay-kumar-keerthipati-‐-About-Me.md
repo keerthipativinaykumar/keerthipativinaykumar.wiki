@@ -1,1 +1,0 @@
-I was working as a Mobile Application Developer Since Four Years, My total Experience Five Years.
